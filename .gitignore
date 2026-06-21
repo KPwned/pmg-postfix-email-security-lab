@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
+
+# Logs (don't commit real lab logs that may contain internal details)
+*.log
+
+# Temp / build files
+*.tmp
+~$*
